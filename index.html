@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirage-Dust: free 5v5 tactical shooter for Windows</title>
+<meta name="description" content="Mirage-Dust is a free 5v5 tactical shooter for Windows. Plant or defuse the bomb on five maps, with bots or friends online.">
+<meta name="theme-color" content="#10131f">
+<meta property="og:title" content="Mirage-Dust">
+<meta property="og:description" content="A free 5v5 tactical shooter for Windows.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ijettno.github.io/mirage-dust/assets/hero.jpg">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("age15")==="yes")document.documentElement.className="ok"}catch(e){}</script>
+</head>
+<body>
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-text">
+  <div class="gate-box">
+    <p class="logo">Mirage-Dust</p>
+    <div id="gate-ask">
+      <h2 id="gate-title">Are you 15 or older?</h2>
+      <p id="gate-text">This game has realistic guns and some blood.</p>
+      <div class="gate-buttons"><button class="btn gold" id="yes">Yes, I'm 15 or older</button><button class="btn line" id="no">No</button></div>
+    </div>
+    <div id="gate-no" hidden>
+      <h2 tabindex="-1" id="gate-sorry">Sorry, this game isn't for you yet</h2>
+      <p>You need to be at least 15 to visit this site and play Mirage-Dust.</p>
+      <button class="btn line" id="back">I chose the wrong answer</button>
+    </div>
+    <noscript><p>Please turn on JavaScript to confirm your age and see this site.</p></noscript>
+  </div>
+</div>
+
+<div id="site">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="#main">Mirage-Dust</a>
+  <nav aria-label="Main"><a href="#game">The game</a><a href="#maps">Maps</a><a href="#arsenal">Arsenal</a><a href="#install">Install</a></nav>
+  <a class="btn gold small" data-download href="#install">Download</a>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <h1>Mirage-Dust</h1>
+    <p class="lead">A 5v5 tactical shooter for Windows. Buy your gear, plant the bomb or stop it, and win the round. Play with friends online, or offline with bots.</p>
+    <div class="cta"><a class="btn gold big" data-download href="#install">Download for Windows</a><p class="fine" data-meta>Free. Windows 10 or 11, 64-bit.</p></div>
+    <p class="warn" data-warn hidden></p>
+  </div>
+</section>
+
+<section id="game" class="wrap">
+  <h2>Every round counts</h2>
+  <div class="split">
+    <img src="assets/play1.jpg" width="1280" height="720" loading="lazy" alt="First-person view of a player aiming a rifle down a street">
+    <div><h3>Shooting you can learn</h3><p>Stop moving and your aim settles. Hold the trigger and the recoil follows a pattern you can master. Bullets go through thin walls, and head shots hit hardest.</p></div>
+  </div>
+  <div class="split flip">
+    <img src="assets/play2.jpg" width="1280" height="720" loading="lazy" alt="A player reloading a rifle at the shooting range">
+    <div><h3>Reloads with weight</h3><p>Your hands pull the old magazine, throw it away and seat a new one. Under pressure they sometimes miss the first try.</p></div>
+  </div>
+  <div class="split">
+    <img src="assets/play3.jpg" width="1280" height="720" loading="lazy" alt="A breach charge blowing a hole through a wooden wall">
+    <div><h3>Make your own way in</h3><p>Stick a breach charge to a marked wall and open a new route. When you plant the bomb, you choose how long its timer runs.</p></div>
+  </div>
+  <ul class="facts">
+    <li><b>Play together</b>Open a lobby, share the code and invite friends. Bots fill the empty places.</li>
+    <li><b>Four ways to play</b>5v5 bomb defusal, 2v2, deathmatch, and a shooting range with a 30-second challenge.</li>
+    <li><b>Your loadouts</b>Save a main gun, a pistol, a melee weapon and a grenade. Five slots are free, and coins you earn unlock more.</li>
+    <li><b>No real money</b>Weapons, skins and soldiers cost coins you earn by playing. Nothing is for sale.</li>
+  </ul>
+</section>
+
+<section id="maps" class="band"><div class="wrap">
+  <h2>Five maps</h2>
+  <div class="maps">
+    <figure class="wide"><img src="assets/map-dust.jpg" width="1280" height="720" loading="lazy" alt="Sunlit desert town with sandstone walls"><figcaption><b>Mirage-Dust</b>A desert town with three lanes and a sniper spot in the middle.</figcaption></figure>
+    <figure><img src="assets/map-port.jpg" width="1280" height="720" loading="lazy" alt="Shipping containers at a harbor"><figcaption><b>Harbor Nine</b>Stacked containers and long sight lines.</figcaption></figure>
+    <figure><img src="assets/map-frost.jpg" width="1280" height="720" loading="lazy" alt="Snow-covered base"><figcaption><b>Frostline</b>A base under falling snow.</figcaption></figure>
+    <figure><img src="assets/map-town.jpg" width="1280" height="720" loading="lazy" alt="Cobbled streets of an old town"><figcaption><b>Old Town</b>Cobbled streets and tight corners.</figcaption></figure>
+    <figure><img src="assets/map-depot.jpg" width="1280" height="720" loading="lazy" alt="Trains standing in a rail yard"><figcaption><b>Rail Depot</b>Fight between parked trains.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="arsenal" class="wrap">
+  <h2>From common to legendary</h2>
+  <p class="intro">Five rarities, from the K-47 you start with to a legendary minigun that needs a moment to spin up.</p>
+  <ul class="guns">
+    <li class="r0"><img src="assets/gun-common.png" width="256" height="160" loading="lazy" alt=""><b>K-47</b><span>Common</span></li>
+    <li class="r1"><img src="assets/gun-uncommon.png" width="256" height="160" loading="lazy" alt=""><b>G36</b><span>Uncommon</span></li>
+    <li class="r2"><img src="assets/gun-rare.png" width="256" height="160" loading="lazy" alt=""><b>SCAR-L</b><span>Rare</span></li>
+    <li class="r3"><img src="assets/gun-epic.png" width="256" height="160" loading="lazy" alt=""><b>AWP-X</b><span>Epic</span></li>
+    <li class="r4"><img src="assets/gun-legendary.png" width="256" height="160" loading="lazy" alt=""><b>Minigun</b><span>Legendary</span></li>
+  </ul>
+  <div class="squad"><img src="assets/squad.jpg" width="1600" height="700" loading="lazy" alt="Six of the playable soldiers standing side by side"><p>Twelve soldiers to choose from, with matching sleeves and gloves in first person.</p></div>
+</section>
+
+<section id="install" class="band"><div class="wrap two">
+  <div>
+    <h2>Install</h2>
+    <ol class="steps">
+      <li>Download the installer and open it.</li>
+      <li>If Windows shows "Windows protected your PC", that's because the installer isn't signed. Check that you got it from this site, then choose <b>More info</b> and <b>Run anyway</b>.</li>
+      <li>Pick a folder and click <b>Install</b>. You don't need administrator rights.</li>
+    </ol>
+    <a class="btn gold big" data-download href="#install">Download for Windows</a>
+    <p class="fine">To remove the game, open Windows Settings, then Apps, and uninstall Mirage-Dust. You can keep your progress.</p>
+  </div>
+  <div>
+    <h3>What you need</h3>
+    <table><tbody>
+      <tr><th scope="row">System</th><td>Windows 10 or 11, 64-bit</td></tr>
+      <tr><th scope="row">Memory</th><td>8 GB</td></tr>
+      <tr><th scope="row">Graphics</th><td>A DirectX 11 or 12 graphics card</td></tr>
+      <tr><th scope="row">Storage</th><td data-space>1 GB free</td></tr>
+      <tr><th scope="row">Internet</th><td>Only for online play</td></tr>
+      <tr><th scope="row">Age</th><td>15 or older</td></tr>
+    </tbody></table>
+    <h3>Main keys</h3>
+    <table><tbody>
+      <tr><th scope="row"><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></th><td>Move</td></tr>
+      <tr><th scope="row"><kbd>Shift</kbd></th><td>Sprint</td></tr>
+      <tr><th scope="row"><kbd>R</kbd></th><td>Reload</td></tr>
+      <tr><th scope="row"><kbd>B</kbd></th><td>Buy menu</td></tr>
+      <tr><th scope="row"><kbd>E</kbd></th><td>Plant, defuse, pick up</td></tr>
+    </tbody></table>
+    <p class="fine">You can change every key in the settings.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p class="logo">Mirage-Dust</p>
+  <p>Online matches run on one player's PC. If that player leaves, the match ends.</p>
+  <details><summary>Credits and licences</summary>
+    <ul>
+      <li><a href="https://sketchfab.com/3d-models/weapons-pack-lowpoly-pro-094a428a5dc54bb1a7a06eabae6b7f87">Weapons Pack Lowpoly Pro</a> by 00amza, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed for this game</li>
+      <li><a href="https://sketchfab.com/3d-models/train-pack-lowpoly-ae58f480bf1a49379f8117479135d1d5">Train Pack Lowpoly</a> by 00amza, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed for this game</li>
+      <li>Soldiers and body animations from <a href="https://www.mixamo.com">Mixamo</a></li>
+      <li>Surface textures from <a href="https://polyhaven.com">Poly Haven</a>, CC0</li>
+      <li>Burntwax FPS Engine and Gridbox Prototype Materials from the Unity Asset Store</li>
+      <li>Bangers typeface, <a href="https://openfontlicense.org">SIL Open Font License</a>. Roboto typeface, <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a></li>
+      <li>Some icons, pictures and sounds were made with AI tools</li>
+      <li>Made with Unity. Unity is a trademark of Unity Technologies</li>
+    </ul>
+  </details>
+</div></footer>
+</div>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

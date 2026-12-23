@@ -1,0 +1,43 @@
+@font-face{font-family:Bangers;src:url(assets/Bangers.ttf);font-display:swap}
+@font-face{font-family:Roboto;src:url(assets/Roboto-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Roboto;src:url(assets/Roboto-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Roboto;src:url(assets/Roboto-Black.ttf);font-weight:900;font-display:swap}
+:root{--ink:#10131f;--pane:#191e30;--edge:#2c3450;--text:#eef1f8;--soft:#b3bcd3;--gold:#ffc43d;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.6 Roboto,system-ui,sans-serif}
+[hidden]{display:none!important}
+img{display:block;max-width:100%;height:auto}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}h2{font-size:clamp(30px,4vw,44px);font-weight:900;letter-spacing:-.02em}h3{font-size:24px;font-weight:700}
+p{margin:0;max-width:62ch}a{color:var(--gold)}
+.logo{font:400 28px/1 Bangers,Impact,sans-serif;letter-spacing:.03em;color:#fff;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:2px solid transparent;border-radius:8px;font:700 17px/1.2 Roboto,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.gold{background:var(--gold);color:#17130a}.gold:hover{background:#ffd573}.line{background:none;border-color:#56618a;color:var(--text)}.line:hover{border-color:#fff}
+.small{min-height:44px;padding:8px 18px;font-size:16px}.big{min-height:60px;padding:14px 32px;font-size:20px}
+:focus-visible{outline:3px solid #7cc4ff;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:12px;z-index:20}.skip:focus{left:8px;top:8px}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:28px;padding:10px max(20px,calc((100% - 1160px)/2));background:rgba(16,19,31,.94);border-bottom:1px solid var(--edge)}
+.top nav{display:flex;gap:24px;margin-left:auto}.top nav a{color:var(--soft);text-decoration:none;padding:10px 0}.top nav a:hover{color:#fff}
+.hero{min-height:min(760px,calc(100svh - 66px));display:flex;align-items:flex-end;padding:120px 0 64px;background:linear-gradient(90deg,rgba(16,19,31,.94) 0,rgba(16,19,31,.72) 38%,rgba(16,19,31,.08) 68%),linear-gradient(0deg,var(--ink) 0,transparent 35%),url(assets/hero.jpg) 60% 40%/cover}
+.hero h1{font:400 clamp(64px,9.5vw,124px)/.9 Bangers,Impact,sans-serif;letter-spacing:.01em;text-shadow:0 4px 0 rgba(0,0,0,.45)}
+.lead{font-size:clamp(18px,2vw,22px);line-height:1.5;margin:20px 0 28px;max-width:44ch}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}.cta .fine{flex-basis:100%;text-shadow:0 1px 4px #000}.fine{color:var(--soft);font-size:15px}
+.warn{margin-top:18px;padding:12px 16px;border-radius:8px;background:#3b2c10;color:#ffe3a3}
+section{padding-block:88px}section h2{margin-bottom:36px}
+.split{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:56px}.split img{border-radius:10px;width:100%}.split p{color:var(--soft);margin-top:12px}.flip img{order:2}
+.facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:28px 56px}.facts li{border-top:1px solid var(--edge);padding-top:18px;color:var(--soft)}.facts b{display:block;color:var(--text);font-size:19px}
+.band{background:var(--pane)}
+.maps{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.maps figure{margin:0}.maps .wide{grid-column:1/-1}.maps img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}.maps .wide img{aspect-ratio:21/9}.maps figcaption{padding-top:12px;color:var(--soft)}.maps b{display:block;color:var(--text);font-size:20px}
+#arsenal h2{margin-bottom:12px}.intro{color:var(--soft);margin-bottom:32px}
+.guns{list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.guns li{--c:#8d97ad;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 38%,var(--pane)),var(--pane) 78%);border-bottom:4px solid var(--c);border-radius:10px;padding:14px 16px}.guns img{margin:auto;width:100%;max-width:190px}.guns b{display:block;font-size:19px}.guns span{color:var(--soft)}.r1{--c:#4fc26b!important}.r2{--c:#3f9bff!important}.r3{--c:#b265ff!important}.r4{--c:#ffb52e!important}
+.squad img{border-radius:10px;width:100%}.squad p{margin-top:14px;color:var(--soft)}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,88px)}.steps{padding-left:22px;margin:0 0 28px}.steps li{padding:0 0 14px 8px}.steps li::marker{color:var(--gold);font-weight:700}.two .fine{margin-top:16px}.two h3{margin-bottom:10px}.two table+h3{margin-top:36px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:11px 0;border-bottom:1px solid var(--edge);vertical-align:top}th{font-weight:400;color:var(--soft);width:42%}
+kbd{display:inline-block;min-width:28px;padding:1px 8px;text-align:center;font:700 14px/22px Roboto,sans-serif;color:var(--text);background:var(--ink);border:1px solid #56618a;border-bottom-width:3px;border-radius:5px}
+footer{padding:48px 0 64px;color:var(--soft)}footer .logo{margin-bottom:12px}details{margin-top:20px}summary{cursor:pointer;padding:10px 0;color:var(--text)}details li{margin-bottom:6px}
+.gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;overflow:auto;background:linear-gradient(rgba(16,19,31,.82),rgba(16,19,31,.95)),url(assets/hero.jpg) center/cover}
+.gate-box{width:min(480px,100%);text-align:center;background:var(--pane);border:1px solid var(--edge);border-radius:14px;padding:40px 32px}.gate-box .logo{font-size:38px;margin:0 auto 24px}.gate-box h2{font-size:28px;letter-spacing:-.01em;outline:0}.gate-box p{margin:12px auto 26px;color:var(--soft)}.gate-buttons{display:grid;gap:12px}
+#site{display:none}.ok #site{display:block}.ok .gate{display:none}
+@media(max-width:860px){.top nav{display:none}.top .btn{margin-left:auto}.split,.two,.facts{grid-template-columns:1fr}.flip img{order:0}.guns{grid-template-columns:repeat(2,1fr)}.r4{grid-column:1/-1}section{padding-block:60px}.hero{padding-bottom:44px;background-position:0 0,0 0,68% 40%}.maps .wide img{aspect-ratio:16/9}}
+@media(max-width:560px){.maps{grid-template-columns:1fr}.cta .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
