@@ -5,5 +5,5 @@ window.GAME = {
   repo: "mirage-dust",             // the repository that has the release
   file: "MirageDust-Setup.exe",    // the installer's file name in the release
   size: "422 MB",                        // filled in by tools, e.g. "210 MB"
-  version: "1.1.0"
+  version: "1.2.0"
 };
