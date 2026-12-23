@@ -2,7 +2,7 @@
 
 A free 5v5 tactical shooter for Windows, for players 15 and older.
 
-- **Website:** https://ijettno.github.io/mirage-dust/
+- **Website:** https://ijettno.com/mirage-dust/
 - **Download:** [MirageDust-Setup.exe](https://github.com/ijetTNO/mirage-dust/releases/latest/download/MirageDust-Setup.exe) (Windows 10 or 11, 64-bit)
 
 This repository holds the website. The installer is under [Releases](https://github.com/ijetTNO/mirage-dust/releases). It isn't signed, so Windows may ask you to confirm before it runs.
